@@ -1,0 +1,12 @@
+{
+  "name": "writing-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "中文写作 Skills：去 AI 味、真人表达审校等",
+  "license": "MIT",
+  "repository": "https://github.com/feiskyer/writing-skills",
+  "keywords": ["pi-package", "skills", "writing", "chinese"],
+  "pi": {
+    "skills": ["./skills"]
+  }
+}

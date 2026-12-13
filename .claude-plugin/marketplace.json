@@ -1,0 +1,24 @@
+{
+  "name": "writing-skills",
+  "description": "中文写作 Skills 合集",
+  "owner": {
+    "name": "Pengfei Ni",
+    "url": "https://github.com/feiskyer"
+  },
+  "plugins": [
+    {
+      "name": "writing-skills",
+      "source": "./",
+      "description": "中文写作 Skills：去 AI 味、真人表达审校等",
+      "version": "0.1.0",
+      "keywords": [
+        "writing",
+        "chinese",
+        "deai",
+        "editing",
+        "写作",
+        "去AI味"
+      ]
+    }
+  ]
+}

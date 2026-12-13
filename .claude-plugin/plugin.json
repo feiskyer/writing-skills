@@ -1,0 +1,11 @@
+{
+  "name": "writing-skills",
+  "version": "0.1.0",
+  "description": "中文写作 Skills：去 AI 味、真人表达审校等",
+  "author": {
+    "name": "Pengfei Ni"
+  },
+  "repository": "https://github.com/feiskyer/writing-skills",
+  "license": "MIT",
+  "keywords": ["writing", "chinese", "deai", "editing", "写作", "去AI味"]
+}
